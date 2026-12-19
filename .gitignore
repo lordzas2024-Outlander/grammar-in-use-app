@@ -1,0 +1,6 @@
+node_modules
+package-lock.json
+fuentes/
+*.pdf
+*.odt
+client_secret*.json

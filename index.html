@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>English Grammar in Use — Estudio Personal</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-header">
+        <div class="brand">
+          <span class="brand-badge">GiU</span>
+          <div>
+            <h1>Grammar in Use</h1>
+            <p class="subtitle">Edición de estudio personal</p>
+          </div>
+        </div>
+        <button class="icon-btn mobile-close" id="closeSidebar" aria-label="Cerrar menú">✕</button>
+      </div>
+
+      <div class="progress-card">
+        <div class="progress-row">
+          <span>Progreso general</span>
+          <strong id="progressLabel">0 / 145</strong>
+        </div>
+        <div class="progress-bar">
+          <div class="progress-fill" id="progressFill" style="width: 0%"></div>
+        </div>
+      </div>
+
+      <div class="search-box">
+        <input type="search" id="searchInput" placeholder="Buscar unidad (ej. past, must, 42)..." />
+      </div>
+
+      <div class="nav-actions">
+        <button class="nav-pill active" id="btnHome" data-view="home">Inicio</button>
+        <button class="nav-pill" id="btnStudyGuide" data-view="study-guide">Study Guide</button>
+        <button class="nav-pill" id="btnProgress" data-view="progress">Progreso</button>
+      </div>
+
+      <nav class="unit-nav" id="unitNav" aria-label="Índice de unidades"></nav>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <button class="icon-btn mobile-menu" id="openSidebar" aria-label="Abrir menú">☰</button>
+        <div class="breadcrumb" id="breadcrumb">Inicio</div>
+        <div class="topbar-actions">
+          <button class="btn-ghost" id="btnTheme" title="Cambiar tema claro/oscuro">◐ Tema</button>
+        </div>
+      </header>
+
+      <div class="content" id="content"></div>
+    </main>
+  </div>
+
+  <script src="data/units-index.js"></script>
+  <script src="data/study-guide.js"></script>
+  <script src="data/units-1-6.js"></script>
+  <script src="data/all-units-raw.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
