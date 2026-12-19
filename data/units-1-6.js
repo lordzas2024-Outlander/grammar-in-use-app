@@ -236,5 +236,356 @@ window.UNITS_DATA = {
         ]
       }
     ]
+  },
+
+  3: {
+    theory: [
+      {
+        title: "A — Present continuous (I am doing) vs Present simple (I do)",
+        body: "We use the continuous for things happening at or around the time of speaking (the action is not complete) and for temporary situations. We use the simple for things in general, things that happen repeatedly, and permanent situations.",
+        bullets: [
+          "The water is boiling. Be careful. / Water boils at 100 degrees Celsius.",
+          "Listen to those people. What language are they speaking? / Excuse me, do you speak English?",
+          "Let’s go out. It isn’t raining now. / It doesn’t rain very much in summer.",
+          "‘I’m busy.’ ‘What are you doing?’ / What do you usually do at weekends?",
+          "I’m getting hungry. Let’s go and eat. / I always get hungry in the afternoon.",
+          "I’m living with some friends until I find a place of my own. / My parents live in London."
+        ]
+      },
+      {
+        title: "B — I always do and I’m always doing",
+        body: "I always do something = I do it every time. I’m always doing something = I do it too often or more often than normal.",
+        bullets: [
+          "I always go to work by car. (not I’m always going)",
+          "I’ve lost my keys again. I’m always losing them. (= I lose them too often)",
+          "Paul is never satisfied. He’s always complaining. (= he complains too much)",
+          "You’re always looking at your phone. Don’t you have anything else to do?"
+        ]
+      }
+    ],
+    exercises: [
+      {
+        id: "3.1",
+        title: "Are the underlined verbs OK? Correct them where necessary.",
+        items: [
+          { n: "1", prompt: "Water boils at 100 degrees Celsius.", answer: "OK", isExample: true },
+          { n: "2", prompt: "How often are you going to the cinema?", answer: "do you go", isExample: true },
+          { n: "3", prompt: "Ben tries to find a job, but he hasn’t had any luck yet.", answer: "is trying" },
+          { n: "4", prompt: "Martina is phoning her mother every day.", answer: "phones" },
+          { n: "5", prompt: "The moon goes round the earth in about 27 days.", answer: "OK" },
+          { n: "6", prompt: "Can you hear those people? What do they talk about?", answer: "are they talking" },
+          { n: "7", prompt: "What do you do in your spare time?", answer: "OK" },
+          { n: "8", prompt: "Sarah is a vegetarian. She doesn’t eat meat.", answer: "OK" },
+          { n: "9", prompt: "I must go now. It gets late.", answer: "It’s getting / It is getting" },
+          { n: "10", prompt: "‘Come on! It’s time to leave.’ ‘OK, I come.’", answer: "I’m coming / I am coming" },
+          { n: "11", prompt: "Paul is never late. He’s always starting work on time.", answer: "He always starts" },
+          { n: "12", prompt: "They don’t get on well. They’re always arguing.", answer: "OK" }
+        ]
+      },
+      {
+        id: "3.2",
+        title: "Put the verb into the correct form, present continuous or present simple.",
+        items: [
+          { n: "1a", prompt: "____ (I / usually / get) hungry in the afternoon.", answer: "I usually get", isExample: true },
+          { n: "1b", prompt: "____ (I / get) hungry. Let’s go and eat something.", answer: "I’m getting", isExample: true },
+          { n: "2a", prompt: "‘____ (you / listen) to the radio?’ ‘No, you can turn it off.’", answer: "Are you listening" },
+          { n: "2b", prompt: "‘____ (you / listen) to the radio a lot?’ ‘No, not very often.’", answer: "Do you listen" },
+          { n: "3a", prompt: "The River Nile ____ (flow) into the Mediterranean.", answer: "flows" },
+          { n: "3b", prompt: "The river ____ (flow) very fast today – much faster than usual.", answer: "is flowing / ’s flowing" },
+          { n: "4a", prompt: "I’m not very active. ____ (I / not / do) any sport.", answer: "I don’t do" },
+          { n: "4b", prompt: "What ____ (you / usually / do) at weekends?", answer: "do you usually do" },
+          { n: "5a", prompt: "Rachel is in New York right now. ____ (She / stay) at the Park Hotel.", answer: "She’s staying / She is staying" },
+          { n: "5b", prompt: "____ (She / always / stay) there when she’s in New York.", answer: "She always stays" }
+        ]
+      },
+      {
+        id: "3.3",
+        title: "Put the verb into the correct form, present continuous or present simple.",
+        items: [
+          { n: "1", prompt: "Why are all these people here? ____ (What / happen)?", answer: "What’s happening", isExample: true },
+          { n: "2", prompt: "Julia is good at languages. ____ (She / speak) four languages very well.", answer: "She speaks" },
+          { n: "3", prompt: "Are you ready yet? ____ (Everybody / wait) for you.", answer: "Everybody’s waiting / Everybody is waiting" },
+          { n: "4", prompt: "I’ve never heard this word. How ____ (you / pronounce) it?", answer: "do you pronounce" },
+          { n: "5", prompt: "Kate ____ (not / work) this week. She’s on holiday.", answer: "isn’t working / is not working / ’s not working" },
+          { n: "6", prompt: "I think my English ____ (improve) slowly. It’s better than it was.", answer: "is improving" },
+          { n: "7", prompt: "Nicola ____ (live) in Manchester. She has never lived anywhere else.", answer: "lives" },
+          { n: "8", prompt: "Can we stop walking soon? ____ (I / start) to get tired.", answer: "I’m starting / I am starting" },
+          { n: "9", prompt: "Sam and Tina are in Madrid right now. ____ (They / visit) a friend of theirs.", answer: "They’re visiting / They are visiting" },
+          { n: "10", prompt: "‘What ____ (your father / do)?’ ‘He’s an architect.’", answer: "does your father do" },
+          { n: "11", prompt: "It took me an hour to get to work this morning. Most days ____ (it / not / take) so long.", answer: "it doesn’t take" },
+          { n: "12", prompt: "____ (I / learn) to drive. My driving test is next month. My father ____ (teach) me.", answer: "I’m learning / I am learning … is teaching / ’s teaching" }
+        ]
+      },
+      {
+        id: "3.4",
+        title: "Finish B’s sentences. Use always -ing.",
+        items: [
+          { n: "1", prompt: "A: I’ve lost my keys again. — B: Not again! ____.", answer: "You’re always losing your keys.", isExample: true },
+          { n: "2", prompt: "A: The car has broken down again. — B: That car is useless. ____.", answer: "It’s always breaking down." },
+          { n: "3", prompt: "A: Look! You’ve made the same mistake again. — B: Oh no, not again! ____.", answer: "I’m always making the same mistake. / … that mistake." },
+          { n: "4", prompt: "A: Oh, I’ve left my phone at home again. — B: Typical! ____.", answer: "You’re always leaving your phone at home." }
+        ]
+      }
+    ]
+  },
+
+  4: {
+    theory: [
+      {
+        title: "A — Verbs not normally used in the continuous",
+        body: "Some verbs are not normally used in continuous forms: like, want, need, prefer, know, realise, understand, recognise, believe, suppose, remember, mean, belong, fit, contain, consist, seem.",
+        bullets: [
+          "I’m hungry. I want something to eat. (not I’m wanting)",
+          "Do you understand what I mean?",
+          "Anna doesn’t seem very happy right now."
+        ]
+      },
+      {
+        title: "B — think",
+        body: "When think means ‘believe’ or ‘have an opinion’, we do not use the continuous. When think means ‘consider’, the continuous is possible.",
+        bullets: [
+          "I think Mary is Canadian, but I’m not sure. (not I’m thinking)",
+          "I’m thinking about what happened. I often think about it.",
+          "Nicky is thinking of giving up her job. (= she is considering it)"
+        ]
+      },
+      {
+        title: "C — am/is/are being",
+        body: "You can say he’s being … / you’re being … etc. to say how somebody is behaving now (doing something they can control). It is not usually possible in other situations.",
+        bullets: [
+          "I can’t understand why he’s being so selfish. He isn’t usually like that.",
+          "Sam is ill. (not is being ill) / Are you tired? (not are you being tired)"
+        ]
+      },
+      {
+        title: "D — see, hear, smell, taste, look, feel",
+        body: "We normally use the present simple with see/hear/smell/taste. You can use the present simple or continuous to say how somebody looks or feels now.",
+        bullets: [
+          "Do you see that man over there? (not are you seeing)",
+          "This soup doesn’t taste very good.",
+          "You look well today. or You’re looking well today.",
+          "How do you feel now? or How are you feeling now?"
+        ]
+      }
+    ],
+    exercises: [
+      {
+        id: "4.1",
+        title: "Put the verb into the correct form, present continuous or present simple.",
+        items: [
+          { n: "1", prompt: "Are you hungry? ____ (you / want) something to eat?", answer: "Do you want", isExample: true },
+          { n: "2", prompt: "Alan says he’s 90 years old, but nobody ____ (believe) him.", answer: "believes" },
+          { n: "3", prompt: "She told me her name, but ____ (I / not / remember) it now.", answer: "I don’t remember / I do not remember / I can’t remember" },
+          { n: "4", prompt: "Don’t put the dictionary away. ____ (I / use) it.", answer: "I’m using / I am using" },
+          { n: "5", prompt: "Don’t put the dictionary away. ____ (I / need) it.", answer: "I need" },
+          { n: "6", prompt: "Air ____ (consist) mainly of nitrogen and oxygen.", answer: "consists" },
+          { n: "7", prompt: "Who is that man? What ____ (he / want)?", answer: "does he want" },
+          { n: "8", prompt: "Who is that man? Why ____ (he / look) at us?", answer: "is he looking" },
+          { n: "9", prompt: "Who is that man? ____ (you / recognise) him?", answer: "Do you recognise" },
+          { n: "10", prompt: "____ (I / think) of selling my car. Would you be interested in buying it?", answer: "I’m thinking / I am thinking" },
+          { n: "11", prompt: "I can’t make up my mind. What ____ (you / think) I should do?", answer: "do you think" },
+          { n: "12", prompt: "Gary wasn’t well earlier, but ____ (he / seem) OK now.", answer: "he seems" }
+        ]
+      },
+      {
+        id: "4.2",
+        title: "Use the words in brackets to make sentences.",
+        imageNote: "Aviso: Este ejercicio acompaña a las viñetas de la página 9 del libro.",
+        items: [
+          { n: "1", prompt: "(you / not / seem / very happy today)", answer: "You don’t seem very happy today.", isExample: true },
+          { n: "2", prompt: "Are you OK? You look worried. (I / think)", answer: "I’m thinking." },
+          { n: "3", prompt: "I’ve no idea. (who / this umbrella / belong to?)", answer: "Who does this umbrella belong to?" },
+          { n: "4", prompt: "(this / smell / good)", answer: "This smells good." },
+          { n: "5", prompt: "No, it’s free. Excuse me. (anybody / sit / there?)", answer: "Is anybody sitting there?" },
+          { n: "6", prompt: "(these gloves / not / fit / me) They’re too small.", answer: "These gloves don’t fit me." }
+        ]
+      },
+      {
+        id: "4.3",
+        title: "Are the underlined verbs OK? Correct them where necessary.",
+        items: [
+          { n: "1", prompt: "Nicky is thinking of giving up her job.", answer: "OK", isExample: true },
+          { n: "2", prompt: "It’s not true. I’m not believing it.", answer: "I don’t believe it.", isExample: true },
+          { n: "3", prompt: "I’m feeling hungry. Is there anything to eat?", answer: "OK / I feel" },
+          { n: "4", prompt: "I’ve never eaten that fruit. What is it tasting like?", answer: "does it taste" },
+          { n: "5", prompt: "I’m not sure what she does. I think she works in a shop.", answer: "OK" },
+          { n: "6", prompt: "Look over there. What are you seeing?", answer: "do you see" },
+          { n: "7", prompt: "You’re very quiet. What are you thinking about?", answer: "OK" }
+        ]
+      },
+      {
+        id: "4.4",
+        title: "Complete the sentences. Use is/are being (continuous) or is/are (simple).",
+        items: [
+          { n: "1", prompt: "I can’t understand why he ____ so selfish. He isn’t usually like that.", answer: "’s being", isExample: true },
+          { n: "2", prompt: "You’ll like Sophie when you meet her. She ____ very nice.", answer: "’s / is" },
+          { n: "3", prompt: "Sarah ____ very nice to me at the moment. I wonder why.", answer: "’s being / is being" },
+          { n: "4", prompt: "They ____ very happy. They’ve just got married.", answer: "’re / are" },
+          { n: "5", prompt: "You’re normally very patient, so why ____ so unreasonable about waiting ten more minutes?", answer: "are you being" },
+          { n: "6", prompt: "Would you like something to eat? ____ hungry?", answer: "Are you" }
+        ]
+      }
+    ]
+  },
+
+  5: {
+    theory: [
+      {
+        title: "A — Past simple (regular and irregular verbs)",
+        body: "Very often the past simple ends in -ed (regular verbs). Many verbs are irregular (write → wrote, see → saw, go → went, shut → shut). See Appendix 1 for irregular verbs.",
+        bullets: [
+          "Mozart lived from 1756 to 1791. He wrote more than 600 pieces of music.",
+          "They invited us to their party, but we decided not to go.",
+          "We saw Alice in town a few days ago."
+        ]
+      },
+      {
+        title: "B — Questions and negatives (did / didn’t)",
+        body: "In questions and negative sentences we use did/didn’t + infinitive (enjoy/see/go etc.).",
+        bullets: [
+          "I enjoyed the party a lot. Did you enjoy it?",
+          "I didn’t buy anything because I didn’t have any money.",
+          "What did you do at the weekend? (not What did you at the weekend?)"
+        ]
+      },
+      {
+        title: "C — Past of be (was / were)",
+        body: "The past of be (am/is/are) is was/were:",
+        bullets: [
+          "I/he/she/it was/wasn’t — was I/he/she/it?",
+          "we/you/they were/weren’t — were we/you/they?",
+          "Was the weather good when you were on holiday?"
+        ]
+      }
+    ],
+    exercises: [
+      {
+        id: "5.2",
+        title: "Complete the sentences using the following verbs in the correct form:",
+        wordBank: "buy   catch   cost   fall   hurt   sell   spend   teach   throw   write",
+        items: [
+          { n: "1", prompt: "Mozart ____ more than 600 pieces of music.", answer: "wrote", isExample: true },
+          { n: "2", prompt: "‘How did you learn to drive?’ ‘My father ____ me.’", answer: "taught" },
+          { n: "3", prompt: "We couldn’t afford to keep our car, so we ____ it.", answer: "sold" },
+          { n: "4", prompt: "Dave ____ down the stairs this morning and ____ his leg.", answer: "fell … hurt" },
+          { n: "5", prompt: "Joe ____ the ball to Sue, who ____ it.", answer: "threw … caught" },
+          { n: "6", prompt: "Kate ____ a lot of money yesterday. She ____ a dress which ____ £100.", answer: "spent … bought … cost" }
+        ]
+      },
+      {
+        id: "5.3",
+        title: "You ask James about his holiday in the US. Write your questions.",
+        items: [
+          { n: "1", prompt: "YOU: ____? — JAMES: To the US.", answer: "Where did you go?", isExample: true },
+          { n: "2", prompt: "YOU: How ____? By car? — JAMES: Yes, we hired a car in San Francisco.", answer: "did you travel / did you go" },
+          { n: "3", prompt: "YOU: It’s a long way to drive. How long ____? — JAMES: Two weeks.", answer: "did it take (you) / was your trip / were you there" },
+          { n: "4", prompt: "YOU: Where ____? In hotels? — JAMES: Yes, small hotels or motels.", answer: "did you stay" },
+          { n: "5", prompt: "YOU: ____ good? — JAMES: Yes, but it was very hot.", answer: "Was the weather" },
+          { n: "6", prompt: "YOU: ____ the Grand Canyon? — JAMES: Of course. It was wonderful.", answer: "Did you go to / Did you see / Did you visit" }
+        ]
+      },
+      {
+        id: "5.4",
+        title: "Complete the sentences. Put the verb into the correct form, positive or negative.",
+        items: [
+          { n: "1", prompt: "It was warm, so I ____ off my coat. (take)", answer: "took", isExample: true },
+          { n: "2", prompt: "The film wasn’t very good. I ____ it much. (enjoy)", answer: "didn’t enjoy", isExample: true },
+          { n: "3", prompt: "I knew Sarah was busy, so I ____ her. (disturb)", answer: "didn’t disturb" },
+          { n: "4", prompt: "We were very tired, so we ____ the party early. (leave)", answer: "left" },
+          { n: "5", prompt: "It was hard carrying the bags. They ____ really heavy. (be)", answer: "were" },
+          { n: "6", prompt: "The bed was very uncomfortable. I ____ well. (sleep)", answer: "didn’t sleep" },
+          { n: "7", prompt: "This watch wasn’t expensive. It ____ much. (cost)", answer: "didn’t cost" },
+          { n: "8", prompt: "The window was open and a bird ____ into the room. (fly)", answer: "flew" },
+          { n: "9", prompt: "I was in a hurry, so I ____ time to call you. (have)", answer: "didn’t have" },
+          { n: "10", prompt: "I didn’t like the hotel. The room ____ very clean. (be)", answer: "wasn’t" }
+        ]
+      }
+    ]
+  },
+
+  6: {
+    theory: [
+      {
+        title: "A — Past continuous (was/were + -ing)",
+        body: "I was doing something = I was in the middle of doing it at a certain time. The action or situation started before this time, but had not finished.",
+        bullets: [
+          "This time last year I was living in Hong Kong.",
+          "What were you doing at 10 o’clock last night?",
+          "I waved to Helen, but she wasn’t looking."
+        ]
+      },
+      {
+        title: "B — Compare I was doing and I did",
+        body: "Past continuous = in the middle of an action. Past simple = complete action.",
+        bullets: [
+          "We were walking home when I met Dan. / We walked home after the party last night.",
+          "Kate was watching TV when we arrived. / Kate watched TV a lot when she was ill last year."
+        ]
+      },
+      {
+        title: "C — Past simple in the middle of past continuous",
+        body: "You can say that something happened (past simple) in the middle of something else (past continuous). But we use the past simple to say that one thing happened after another.",
+        bullets: [
+          "Matt phoned while we were having dinner.",
+          "It was raining when I got up.",
+          "I was walking along the road when I saw Dan. So I stopped, and we talked for a while."
+        ]
+      },
+      {
+        title: "D — Non-continuous verbs",
+        body: "Some verbs (for example, know and want) are not normally used in continuous forms. See Unit 4A.",
+        bullets: [
+          "We were good friends. We knew each other well. (not we were knowing)",
+          "I was enjoying the party, but Chris wanted to go home. (not was wanting)"
+        ]
+      }
+    ],
+    exercises: [
+      {
+        id: "6.1",
+        title: "Complete the sentences. Choose from:",
+        wordBank: "was looking   was wearing   wasn’t listening   weren’t looking   was snowing   was working   were sitting   were you going",
+        items: [
+          { n: "1", prompt: "Today Helen is wearing a skirt. Yesterday she ____ trousers.", answer: "was wearing", isExample: true },
+          { n: "2", prompt: "‘What did he say?’ ‘I don’t know. I ____.’", answer: "wasn’t listening" },
+          { n: "3", prompt: "We ____ at the back of the theatre. We couldn’t hear very well.", answer: "were sitting" },
+          { n: "4", prompt: "This time last year Steve ____ on a farm.", answer: "was working" },
+          { n: "5", prompt: "They didn’t see me. They ____ in my direction.", answer: "weren’t looking" },
+          { n: "6", prompt: "The weather was bad. It was very cold and it ____.", answer: "was snowing" },
+          { n: "7", prompt: "I saw you in your car. Where ____?", answer: "were you going" },
+          { n: "8", prompt: "I saw Kate a few minutes ago. She ____ for you.", answer: "was looking" }
+        ]
+      },
+      {
+        id: "6.2",
+        title: "Which goes with which?",
+        wordBank: "a when she was living in Rome. | b she was working in a clothes shop. | c when I was driving home. | d but nobody was watching it. | e while we were watching a film. | f my friends were waiting for me. | g because he wasn’t feeling well.",
+        items: [
+          { n: "1", prompt: "When I got to the cafe", answer: "f", isExample: true },
+          { n: "2", prompt: "We fell asleep", answer: "e" },
+          { n: "3", prompt: "Amy learnt Italian", answer: "a" },
+          { n: "4", prompt: "Tom didn’t come out with us", answer: "g" },
+          { n: "5", prompt: "The car began to make a strange noise", answer: "c" },
+          { n: "6", prompt: "The TV was on", answer: "d" },
+          { n: "7", prompt: "When I first met Jessica", answer: "b" }
+        ]
+      },
+      {
+        id: "6.4",
+        title: "Put the verb into the correct form, past continuous or past simple.",
+        items: [
+          { n: "1", prompt: "Jenny ____ (wait) for me when I ____ (arrive).", answer: "was waiting … arrived", isExample: true },
+          { n: "2", prompt: "‘What ____ (you / do) at this time yesterday?’ ‘I was asleep.’", answer: "were you doing" },
+          { n: "3", prompt: "‘____ (you / go) out last night?’ ‘No, I was too tired.’", answer: "Did you go" },
+          { n: "4", prompt: "How fast ____ (you / drive) when the accident ____ (happen)?", answer: "were you driving … happened" },
+          { n: "5", prompt: "Sam ____ (take) a picture of me while I ____ (not / look).", answer: "took … wasn’t looking" },
+          { n: "6", prompt: "We were in a very difficult position. We ____ (not / know) what to do, so we ____ (do) nothing.", answer: "didn’t know … did" },
+          { n: "7", prompt: "I haven’t seen Alan for ages. When I last ____ (see) him, he ____ (try) to find a job.", answer: "saw … was trying" },
+          { n: "8", prompt: "I ____ (walk) along the street when suddenly I ____ (hear) something behind me. Somebody ____ (follow) me. I was scared and I ____ (start) to run.", answer: "was walking … heard … was following … started" },
+          { n: "9", prompt: "When I was young, I ____ (want) to be a pilot. Later I ____ (change) my mind.", answer: "wanted … changed" },
+          { n: "10", prompt: "Last night I ____ (drop) a plate when I ____ (do) the washing up. Fortunately it ____ (not / break).", answer: "dropped … was doing … didn’t break" }
+        ]
+      }
+    ]
   }
 };
