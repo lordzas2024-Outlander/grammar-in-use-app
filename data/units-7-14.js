@@ -44,7 +44,7 @@ Object.assign(window.UNITS_DATA, {
       {
         id: "7.1",
         title: "Read the situations and complete the sentences using the present perfect.",
-        wordBank: "break   disappear   go up   grow   improve   lose   shrink   stop",
+        wordBank: "break / disappear / go up / grow / improve / lose / shrink / stop",
         items: [
           { n: "1", prompt: "Tom is looking for his key. He can’t find it.", answer: "Tom has lost his key.", isExample: true },
           { n: "2", prompt: "Maria’s English wasn’t very good. Now it is better.", answer: "Her English has improved." },
@@ -132,7 +132,7 @@ Object.assign(window.UNITS_DATA, {
       {
         id: "8.2",
         title: "Complete B’s answers. Some sentences are positive and some negative.",
-        wordBank: "be   be   eat   happen   have   have   meet   play   read   see   try",
+        wordBank: "be / be / eat / happen / have / have / meet / play / read / see / try",
         items: [
           { n: "1", prompt: "What’s Mark’s sister like? — I’ve no idea. I ____ her.", answer: "’ve never met", isExample: true },
           { n: "2", prompt: "Is everything going well? — Yes, we ____ any problems so far.", answer: "haven’t had", isExample: true },

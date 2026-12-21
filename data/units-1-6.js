@@ -48,7 +48,7 @@ window.UNITS_DATA = {
       {
         id: "1.1",
         title: "What’s happening in the pictures? Choose from these verbs:",
-        wordBank: "cross   hide   scratch   take   tie   wave",
+        wordBank: "across / hide / scratch / take / tie / wave",
         imageNote: "Aviso: Este ejercicio depende de las ilustraciones de la página 3 del libro.",
         items: [
           { n: "1", prompt: "She’s ____ a picture.", answer: "She’s taking a picture.", isExample: true },
@@ -169,7 +169,7 @@ window.UNITS_DATA = {
       {
         id: "2.1",
         title: "Complete the sentences using the following verbs:",
-        wordBank: "cause(s)   close(s)   connect(s)   go(es)   live(s)   speak(s)   take(s)",
+        wordBank: "cause(s) / close(s) / connect(s) / go(es) / live(s) / speak(s) / take(s)",
         items: [
           { n: "1", prompt: "Tanya ____ German very well.", answer: "speaks", isExample: true },
           { n: "2", prompt: "Ben and Jack ____ to the same school.", answer: "go" },
@@ -197,7 +197,7 @@ window.UNITS_DATA = {
       {
         id: "2.3",
         title: "Complete the sentences using these verbs. Sometimes you need the negative.",
-        wordBank: "believe   eat   flow   go   grow   make   rise   tell   translate",
+        wordBank: "believe / eat / flow / go / grow / make / rise / tell / translate",
         items: [
           { n: "1", prompt: "The earth ____ round the sun.", answer: "goes", isExample: true },
           { n: "2", prompt: "Rice ____ in cold climates.", answer: "doesn’t grow", isExample: true },
@@ -225,7 +225,7 @@ window.UNITS_DATA = {
       {
         id: "2.5",
         title: "Complete using the following:",
-        wordBank: "I agree   I apologise   I insist   I promise   I recommend   I suggest",
+        wordBank: "I agree / I apologise / I insist / I promise / I recommend / I suggest",
         items: [
           { n: "1", prompt: "Mr Evans is not in the office today. ____ you try calling him tomorrow.", answer: "I suggest", isExample: true },
           { n: "2", prompt: "I won’t tell anybody what you said. ____.", answer: "I promise" },
@@ -462,7 +462,7 @@ window.UNITS_DATA = {
       {
         id: "5.2",
         title: "Complete the sentences using the following verbs in the correct form:",
-        wordBank: "buy   catch   cost   fall   hurt   sell   spend   teach   throw   write",
+        wordBank: "buy / catch / cost / fall / hurt / sell / spend / teach / throw / write",
         items: [
           { n: "1", prompt: "Mozart ____ more than 600 pieces of music.", answer: "wrote", isExample: true },
           { n: "2", prompt: "‘How did you learn to drive?’ ‘My father ____ me.’", answer: "taught" },
@@ -544,7 +544,7 @@ window.UNITS_DATA = {
       {
         id: "6.1",
         title: "Complete the sentences. Choose from:",
-        wordBank: "was looking   was wearing   wasn’t listening   weren’t looking   was snowing   was working   were sitting   were you going",
+        wordBank: "was looking / was wearing / wasn’t listening / weren’t looking / was snowing / was working / were sitting / were you going",
         items: [
           { n: "1", prompt: "Today Helen is wearing a skirt. Yesterday she ____ trousers.", answer: "was wearing", isExample: true },
           { n: "2", prompt: "‘What did he say?’ ‘I don’t know. I ____.’", answer: "wasn’t listening" },

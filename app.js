@@ -548,13 +548,13 @@
   function renderRawTabPanel(rawData) {
     const preStyle = "white-space:pre-wrap; font-family:inherit; line-height:1.65; margin:0; font-size:0.95rem;";
     if (currentTab === "theory") {
-      return `<div class="card"><pre style="${preStyle}">${escapeHtml(rawData.theory || "Sin texto de teoría.")}</pre></div>`;
+      return renderRawTheory(rawData.theory || "Sin texto de teoría.");
     }
     if (currentTab === "exercises") {
-      return `<div class="card"><pre style="${preStyle}">${escapeHtml(rawData.exercises || "Sin texto de ejercicios.")}</pre></div>`;
+      return renderRawExercises(rawData.exercises || "Sin texto de ejercicios.", rawData.key || "");
     }
     if (currentTab === "answers") {
-      return `<div class="card"><p class="subtitle" style="margin-top:0;">Respuestas textuales extraídas de <strong>Key to Exercises</strong> del libro:</p><pre style="${preStyle}">${escapeHtml(rawData.key || "Sin clave disponible.")}</pre></div>`;
+      return renderRawAnswers(rawData.key || "Sin clave disponible.");
     }
     if (currentTab === "notes") {
       return `
@@ -565,6 +565,143 @@
       `;
     }
     return "";
+  }
+
+  function splitRawExerciseSections(text) {
+    const unitPrefix = String(currentUnit);
+    const idPattern = new RegExp(`(?:^|\\n)${unitPrefix}\\.([0-9]+)\\b`, "g");
+    const matches = Array.from(text.matchAll(idPattern));
+    if (!matches.length) return [];
+
+    return matches.map((match, idx) => {
+      const start = match.index + match[0].length;
+      const end = idx + 1 < matches.length ? matches[idx + 1].index : text.length;
+      return {
+        id: `${unitPrefix}.${match[1]}`,
+        body: text.slice(start, end).trim()
+      };
+    });
+  }
+
+  function parseRawExerciseItems(body) {
+    const itemPattern = /(?:^|\n)\s*(\d+[a-z]?|[a-z]\))\s+(.+?)(?=\n\s*(?:\d+[a-z]?|[a-z]\))\s+|$)/gs;
+    const matches = Array.from(body.matchAll(itemPattern));
+    if (!matches.length) {
+      return { title: body.split("\n")[0] || "Exercise", items: [] };
+    }
+
+    const firstItemIndex = matches[0].index;
+    const title = body.slice(0, firstItemIndex).replace(/^\s*[\r\n]+/, "").replace(/\s+/g, " ").trim();
+    const items = matches.map((match) => ({
+      n: match[1].replace(/\)$/, ""),
+      prompt: match[2].replace(/\s+/g, " ").trim()
+    }));
+    return { title: title || "Exercise", items };
+  }
+
+  function parseRawKeyAnswers(keyText) {
+    const answers = {};
+    for (const section of splitRawExerciseSections(keyText)) {
+      const itemPattern = /(?:^|\n)\s*(\d+[a-z]?|[a-z]\))\s+(.+?)(?=\n\s*(?:\d+[a-z]?|[a-z]\))\s+|$)/gs;
+      for (const match of section.body.matchAll(itemPattern)) {
+        answers[`${section.id}_${match[1].replace(/\)$/, "")}`] = match[2].replace(/\s+/g, " ").trim();
+      }
+    }
+    return answers;
+  }
+
+  function renderRawTheory(theoryText) {
+    const clean = theoryText.replace(/^\s*Unit\s*\n?\s*\d+\s*/i, "").trim();
+    const lines = clean
+      .split(/\n+/)
+      .map((line) => line.trim())
+      .filter((line) => line && !/^(?:[A-Z]|Exercises?|Unit|\d{1,3})$/.test(line));
+    return `
+      <div class="theory-section">
+        <h3>Teoría</h3>
+        ${lines.map((line) => `<p>${escapeHtml(line)}</p>`).join("")}
+      </div>
+    `;
+  }
+
+  function renderRawExercises(exerciseText, keyText) {
+    const sections = splitRawExerciseSections(exerciseText);
+    if (!sections.length) {
+      return `<div class="card"><pre style="white-space:pre-wrap; font-family:inherit; line-height:1.65; margin:0;">${escapeHtml(exerciseText)}</pre></div>`;
+    }
+
+    const keyAnswers = parseRawKeyAnswers(keyText);
+    return sections.map((section, exIdx) => {
+      const parsed = parseRawExerciseItems(section.body);
+      if (!parsed.items.length) {
+        return `
+          <div class="exercise-block">
+            <div class="exercise-header">
+              <div><span class="ex-badge">${escapeHtml(section.id)}</span> <strong>${escapeHtml(parsed.title)}</strong></div>
+              <button class="btn-ghost" data-reveal-ex="${exIdx}">Mostrar/ocultar claves</button>
+            </div>
+            <pre style="white-space:pre-wrap; font-family:inherit; line-height:1.65; margin:0;">${escapeHtml(section.body)}</pre>
+          </div>
+        `;
+      }
+
+      return `
+        <div class="exercise-block">
+          <div class="exercise-header">
+            <div><span class="ex-badge">${escapeHtml(section.id)}</span> <strong>${escapeHtml(parsed.title)}</strong></div>
+            <button class="btn-ghost" data-reveal-ex="${exIdx}">Mostrar/ocultar claves</button>
+          </div>
+          ${parsed.items.map((item, itemIdx) => {
+            const key = `u${currentUnit}_r${exIdx}_i${itemIdx}`;
+            const val = state.inputs[key] || "";
+            const answer = keyAnswers[`${section.id}_${item.n}`] || "";
+            const isExample = item.n === "1" && (answer === "" || /\bexample answers\b/i.test(section.body));
+            if (isExample) {
+              return `
+                <div class="ex-item" style="opacity:0.9;">
+                  <div class="ex-prompt"><span class="tag ok" style="margin-right:6px;">Ejemplo</span><strong>${escapeHtml(item.n)}.</strong> ${escapeHtml(item.prompt)}</div>
+                  ${answer ? `<div class="answer-box">Ejemplo del libro: ${escapeHtml(answer)}</div>` : ""}
+                </div>
+              `;
+            }
+            return `
+              <div class="ex-item">
+                <div class="ex-prompt"><strong>${escapeHtml(item.n)}.</strong> ${escapeHtml(item.prompt)}</div>
+                <div class="ex-controls">
+                  <input class="ex-input" type="text" data-input-key="${key}" value="${escapeHtml(val)}" placeholder="Escribe tu respuesta..." />
+                  ${answer ? `<button class="btn-secondary" data-check-one="${key}" data-answer="${escapeHtml(answer)}">Comprobar</button>` : ""}
+                  ${answer ? `<button class="btn-ghost" data-reveal-one="${key}">Clave del libro</button>` : ""}
+                </div>
+                ${answer ? `<div class="answer-box hidden" id="chk-${key}"></div>
+                <div class="answer-box hidden" id="ans-${key}">Libro: ${escapeHtml(answer)}</div>` : ""}
+              </div>
+            `;
+          }).join("")}
+        </div>
+      `;
+    }).join("");
+  }
+
+  function renderRawAnswers(keyText) {
+    const sections = splitRawExerciseSections(keyText);
+    if (!sections.length) {
+      return `<div class="card"><p class="subtitle" style="margin-top:0;">Respuestas textuales extraídas de <strong>Key to Exercises</strong> del libro:</p><pre style="white-space:pre-wrap; font-family:inherit; line-height:1.65; margin:0;">${escapeHtml(keyText)}</pre></div>`;
+    }
+
+    return `
+      <div class="card">
+        <p class="subtitle" style="margin-top:0;">Respuestas textuales extraídas de <strong>Key to Exercises</strong> del libro:</p>
+        ${sections.map((section) => {
+          const parsed = parseRawExerciseItems(section.body);
+          return `
+            <div style="margin-bottom:14px;">
+              <h3 style="margin:0 0 6px;"><span class="ex-badge">${escapeHtml(section.id)}</span></h3>
+              <pre style="white-space:pre-wrap; font-family:inherit; line-height:1.65; margin:0; font-size:0.9rem;">${escapeHtml(section.body)}</pre>
+            </div>
+          `;
+        }).join("")}
+      </div>
+    `;
   }
 
   function normalizeAnswer(str) {
@@ -591,6 +728,11 @@
       inp.addEventListener("input", () => {
         state.inputs[inp.dataset.inputKey] = inp.value;
         saveState();
+      });
+      inp.addEventListener("keydown", (event) => {
+        if (event.key !== "Enter") return;
+        event.preventDefault();
+        inp.closest(".ex-item")?.querySelector("[data-check-one]")?.click();
       });
     });
 

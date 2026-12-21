@@ -151,7 +151,7 @@ Object.assign(window.UNITS_DATA, {
       {
         id: "17.4",
         title: "Complete the sentences. Use an expression with have in the correct form.",
-        wordBank: "have a baby   have a break   have a chat   have trouble   have a shower   have a look   have lunch   have a party   have a nice time   have a holiday",
+        wordBank: "have a baby / have a break / have a chat / have trouble / have a shower / have a look / have lunch / have a party / have a nice time / have a holiday",
         items: [
           { n: "1", prompt: "I don’t eat much during the day. I never ____.", answer: "have lunch", isExample: true },
           { n: "2", prompt: "David starts work at 8 o’clock and ____ at 10.30.", answer: "has a break" },
@@ -219,7 +219,7 @@ Object.assign(window.UNITS_DATA, {
       {
         id: "18.2",
         title: "Complete the sentences. Choose from the box.",
-        wordBank: "did   didn’t   to   use   used   used to   used to be   used to have   be able",
+        wordBank: "did / didn’t / to / use / used / used to / used to be / used to have / be able",
         items: [
           { n: "1", prompt: "Lisa ____ very long hair when she was a child.", answer: "used to have", isExample: true },
           { n: "2", prompt: "We ____ to watch TV a lot, but we don’t have a TV any more.", answer: "used" },
